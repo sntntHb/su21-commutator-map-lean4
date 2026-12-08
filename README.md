@@ -1,5 +1,7 @@
 # ARXM-30108: Non-Surjectivity of the Commutator Map in $\mathfrak{su}(2, 1)$ (Lean 4)
 
+[![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR%20%234715-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4715)
+
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) formalization and complete negative resolution of **Question 9** from Karl H. Hofmann and Sidney A. Morris, *Pro-Lie Groups: A Survey with Open Problems*, Axioms 4(3), 2015, pp. 294–312 ([arXiv:1506.06852v2](https://arxiv.org/abs/1506.06852v2), line 1509).
 
 > **Note on Scope:** Questions 5, 7, and 8 of Hofmann & Morris (2015) are excluded from this repository.
